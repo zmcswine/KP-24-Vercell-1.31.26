@@ -1,0 +1,6 @@
+{
+  "framework": "nextjs",
+  "installCommand": "yarn install --non-interactive",
+  "buildCommand": "yarn build",
+  "outputDirectory": ".next"
+}
